@@ -46,7 +46,7 @@ Minden fejezetben van egy `NN_megoldasok.py` fájl a feladatok megoldásaival.
 
 1. Töltsd le a tárolót: zöld **Code** gomb → **Download ZIP**, vagy:
    ```
-   git clone https://github.com/<felhasználónév>/<tároló-neve>.git
+   git clone https://github.com/rozsit/180_Python_kezd-_tanfolyam.git
    ```
 2. Nyisd meg a `Python_kezdo_tanfolyam.docx` fájlt, és kezdd az 1. fejezettel.
 3. A példákat a VS Code-ban futtasd az adott fejezet mappájából.
